@@ -4,7 +4,7 @@
 
 **Machine Learning · Bioinformatics · Accessibility Tools · Multi-Agent Systems**
 
-Welcome to my profile! I'm a high-school AI/ML researcher and developer. I'm a **first-author researcher** on interpretable ML for breast-cancer risk and Long COVID prediction, and an **AI/ML Engineering Intern at [Entire.io](https://entire.io)**, where I build tooling for multi-agent software workflows, semantic diffs, and AI-aware code attribution.
+Welcome to my profile! I'm a high-school AI/ML researcher and developer. I'm a **first-author researcher** on interpretable ML for breast-cancer risk and Long COVID prediction, and a **SWE Intern at [Entire.io](https://entire.io)**, where I build tooling for multi-agent software workflows, semantic diffs, and AI-aware code attribution.
 
 ---
 
