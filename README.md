@@ -18,11 +18,10 @@ Welcome to my profile! I'm a high-school AI/ML researcher and developer. I'm a *
 
 ## 💼 Experience
 
-**AI/ML Engineering Intern — [Entire.io](https://entire.io)**
+**Software Engineering Intern — [Entire.io](https://entire.io)**
 Building AI/ML and developer tooling for multi-agent software-engineering workflows:
 - 🔌 **entire-adapter** — a lightweight multi-agent framework adapter for CrewAI & LangGraph
 - 🧩 **entire-sem** — a semantic checkpoint diff tool using tree-sitter across 23 languages
-- 🤖 Added **Qwen Code** external-agent support to the Entire CLI
 - 🔍 Implemented AI-aware `entire blame` and `entire why` commands
 
 ---
